@@ -6,12 +6,7 @@
 	objectVersion = 77;
 	objects = {
 
-/* Begin PBXBuildFile section */
-		594E5CEB2F1100F20002ACD2 /* AddGroceryItemView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 594E5CEA2F1100F20002ACD2 /* AddGroceryItemView.swift */; };
-/* End PBXBuildFile section */
-
 /* Begin PBXFileReference section */
-		594E5CEA2F1100F20002ACD2 /* AddGroceryItemView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddGroceryItemView.swift; sourceTree = "<group>"; };
 		59E061FF2F0FA3A800194B41 /* GroceryList.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GroceryList.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
@@ -37,7 +32,6 @@
 		59E061F62F0FA3A800194B41 = {
 			isa = PBXGroup;
 			children = (
-				594E5CEA2F1100F20002ACD2 /* AddGroceryItemView.swift */,
 				59E062012F0FA3A800194B41 /* GroceryList */,
 				59E062002F0FA3A800194B41 /* Products */,
 			);
@@ -125,7 +119,6 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				594E5CEB2F1100F20002ACD2 /* AddGroceryItemView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
